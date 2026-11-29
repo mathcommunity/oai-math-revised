@@ -23,6 +23,7 @@ Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 - [Prerona Chatterjee, Mrinal Kumar, Adrian She, Ben Lee Volk, *A Quadratic Lower Bound for Algebraic Branching Programs and Formulas*](https://arxiv.org/abs/1911.11793) (arXiv:1911.11793, 2019/2020). Gives an earlier Ω(n^2) vertex lower bound for general ABPs, relevant to the paper's Ω(m^3) ABP consequence; not in the paper's bibliography.
 
 ## Digests and expositions
+- [Karthik Sheshadri, *Extending OpenAI's cubic lower bound for the permanent to odd characteristic, Pfaffian representations, and polynomial entries*](https://eccc.weizmann.ac.il/report/2026/287/) (ECCC TR26-287, 2026-10-29). Extends OpenAI's September 2026 result establishing the first cubic lower bound on border determinantal complexity to new contexts, removing the characteristic-zero limitation and including Pfaffian representations.
 - [Latent Seminar, *Cubic lower bounds for permanent determinant representations*](https://lowrank.github.io/latent-seminar/OpenAI-Math/108-permanent-determinant-lower-bound) (2026-10-07). Exposition of the smooth-form obstruction, coefficient-selection construction and persistence under border limits; it states that it does not independently verify the proof or rebuild the Lean development. [family-level]
 
 ## News and blogs
