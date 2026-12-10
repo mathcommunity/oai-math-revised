@@ -1,6 +1,8 @@
 # [Euclidean geometry in the asymptotic spectrum of tensors](paper.pdf)
 
-OpenAI · November 24, 2026 edition
+**Author:** OpenAI (with community contributions)
+
+**Date:** December 10, 2026
 
 Over every field, Theorem 1.1 assigns costs to tensors whose indices are placed in a real Hilbert space. A bit shared between two sites costs their Euclidean distance. For any finite set of sites, the cost of sharing one bit among them is the mean width of their convex hull, normalized to give a segment its length. For three sites this is half the perimeter of their triangle.
 
@@ -24,7 +26,7 @@ cp main.pdf ../paper.pdf
 
 ```bibtex
 @misc{OAI:Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026,
-  author = {{OpenAI}},
+  author = {{OpenAI (with community contributions)}},
   title = {{Euclidean geometry in the asymptotic spectrum of tensors}},
   howpublished = {OpenAI Math Release preprint
                   \href{https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf}{OAI:Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026}},
