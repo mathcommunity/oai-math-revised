@@ -34,6 +34,7 @@ Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-30.
 - None found.
 
 ## Digests and expositions
+- [Baitian Li, *Semidirect sums of tensors and the matrix multiplication exponent*](https://eccc.weizmann.ac.il/report/2026/298/) (ECCC TR26-298, 2026-11-03). Exposition of the recent OpenAI preprints establishing ω ≤ 9/4, introducing the "untwisting lemma for semidirect sums of tensors" as a generalizable technique for tensor analysis.
 - [Readable Intelligence, *An Upper Bound of 9/4 for the Matrix Multiplication Exponent (readable version)*](https://readable-intelligence.com/paper/90872dcda176?view=readable) (readable-intelligence.com, 2026). Rewritten version of this paper intended to be easier to read. [AI-generated per source]
 - [fringewidth, *Where 9/4 Comes From*](https://hrishik.me/understand-matmul/) (interactive guide, October 2026; source github.com/fringewidth/understand-matmul). High-school-level interactive explainer of the paper's argument, including the polynomial-multiplication profile and the final comparison of growth rates.
 - [Azmat (BinaryVerse AI), *OpenAI Matrix Multiplication: The Proof Behind The 2.25 Leap*](https://binaryverseai.com/openai-matrix-multiplication/) (blog, 2026-10-07). Summary of the paper's method: tensor characters, the separation construction, and the two polynomial-multiplication inequalities.

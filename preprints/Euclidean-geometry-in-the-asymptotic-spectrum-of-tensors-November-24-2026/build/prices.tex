@@ -61,6 +61,26 @@ binary wires produces $\Delta_S(2)$. Hence
  \sum_{ab\text{ in the tree}} d(a,b).
 \end{equation}
 
+\begin{remark*}[Diversities; added in the community revision]
+In the terminology of Bryant and Tupper~\cite{BryantTupper2012}, the
+function $\delta$ is a \emph{diversity} on the parties when $d$ is a
+metric. In general it satisfies the relaxed axioms
+of~\cite{BryantTupper2014}, which allow $\delta$ to vanish on larger
+sets; such functions are called semidiversities
+in~\cite{BryantTupperLinear}. Indeed $\delta$ vanishes on
+singletons, and for finite nonempty sets of parties $A,B,C$,
+\[
+ \delta(A\cup C)\ \le\ \delta(A\cup B)+\delta(B\cup C).
+\]
+As for the triangle inequality for $d$, a local map at a party of $B$
+equates the labels of the two diagonals, and a diagonal restricts to any
+nonempty subset of its parties. The metric that $\delta$ induces on
+pairs is $d$. With this identification, \eqref{eq:span-price} is the
+comparison of a diversity with the diameter diversity and the Steiner
+tree diversity of its induced metric
+\cite[Theorem~4]{BryantTupper2014}.
+\end{remark*}
+
 A \emph{placement} $x=(x_1,\ldots,x_r)$ assigns the indices of a nonzero
 tensor $T$ to parties. We group the indices at each party and write $H(T;x)$ for the
 resulting price. Changing a placement keeps the coefficient array of $T$
