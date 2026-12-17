@@ -22,7 +22,7 @@ Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 - [Jonathan Rohleder, *Inequalities between Neumann and Dirichlet Laplacian eigenvalues on planar domains*](https://arxiv.org/abs/2306.12922) (arXiv:2306.12922, v4 Jun 2025). Introduces a variational principle on simply connected planar Lipschitz domains of the same kind as the tangent-vector-field principle in Section 3 of this paper, whose bibliography cites only Rohleder's arXiv:2106.05224 and the 2024 extended abstract.
 
 ## Digests and expositions
-- None found.
+- [Rodrigo Bañuelos, *An Exposition of OpenAI's Planar Hot Spots Theorem*](https://arxiv.org/abs/2611.41068) (arXiv:2611.41068, 2026-11-30). Provides an exposition of OpenAI's proof that first positive Neumann eigenfunctions on bounded smooth simply connected planar domains have no interior critical points; contributes an alternative regularization approach, generalizes the resolvent methodology, and provides quantitative gradient estimates.
 
 ## News and blogs
 - None found.

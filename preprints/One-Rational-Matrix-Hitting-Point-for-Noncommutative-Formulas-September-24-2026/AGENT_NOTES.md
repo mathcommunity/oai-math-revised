@@ -3,7 +3,7 @@
 Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 
 ## Follow-up works
-- None found.
+- [Ran Raz, *Exponential Lower Bounds for Non-Commutative Circuits*](https://eccc.weizmann.ac.il/report/2026/359/) (ECCC TR26-359, 2026-12-03, revised 2026-12-09). Applies methods from OpenAI's recent breakthroughs in arithmetic circuit complexity to prove exponential lower bounds for non-commutative arithmetic circuits; provides explicit n-variate degree-n non-commutative polynomials requiring circuits of size ≥ 2^Ω(n), including for the determinant and permanent.
 
 ## Comments and discussion
 - None found.

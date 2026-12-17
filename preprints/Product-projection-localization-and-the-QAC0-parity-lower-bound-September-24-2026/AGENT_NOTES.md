@@ -21,6 +21,7 @@ Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 - [Yangjing Dong, Fengning Ou and Penghui Yao, *On the Computational Power of Geometrically Local QAC circuits*](https://arxiv.org/abs/2604.07178) (arXiv:2604.07178v2, 2026-09-30). Studies geometrically local versions of the circuit model and relates a stronger polynomial-size parity width lower bound to the parity exclusion claimed by this family. [family-level]
 
 ## Digests and expositions
+- [Lucas Gretta and Malvika Raj Joshi, *The Source of the Power and Limitations of QAC⁰*](https://arxiv.org/abs/2612.13584) (arXiv:2612.13584, 2026-12-08). Presents a human version of the OpenAI proof of PARITY ∉ QAC⁰ and derives consequences not present in the original manuscript; shows that the proof yields Ω(log log log n) lower bound for parity for both QAC⁰ and QAC⁰[QRAM], and that strong pseudo-randomness is not achievable in QAC⁰.
 - [AI Proved What?, *Shallow circuits, no parity, proved at last?*](https://aiprovedwhat.com/episodes/274-parity-not-qac0/) (episode 274, October 2026). Provides a short video and transcript outlining the measured-output claim, product-projection localization and the companion pruning argument. [AI-generated per source] [family-level]
 
 ## News and blogs
