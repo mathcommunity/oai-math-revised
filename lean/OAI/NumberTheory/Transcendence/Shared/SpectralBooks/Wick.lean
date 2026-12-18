@@ -635,7 +635,7 @@ theorem wickTerm_reverse (κ : α → α → k) {l r : List α} (p : Matching l 
     normal_append_swap k C A hcc haa p.leftRest p.rightRest, p.leftRest_length, p.rightRest_length,
     pow_add, smul_smul, smul_smul]
   congr 1
-  ring
+  exact mul_right_comm _ _ _
 
 include hcc haa in
 /-- Reindexing by the reversed matching exchanges the Wick sums with the
