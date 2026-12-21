@@ -3,7 +3,7 @@
 Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 
 ## Follow-up works
-- None found.
+- [Alexander Lytchak, *Euclidean filling inequalities in CAT(0) spaces*](https://arxiv.org/abs/2611.13159) (arXiv:2611.13159, November 2026). A detailed exposition that reorganizes parts of the proof, provides additional arguments and explanations, and extends the result to complete spaces without assuming properness or compact support.
 
 ## Comments and discussion
 - None found.
