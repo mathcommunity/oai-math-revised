@@ -12,7 +12,7 @@ Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 - None found.
 
 ## Related prior literature mentioned by others
-- None found.
+- [Glen Wheeler, *Pinchoff by surface diffusion*](https://arxiv.org/abs/2608.21882) (arXiv:2608.21882, August 2026). An earlier example of this construction technique for a fourth-order geometric flow. In §§3–5, Wheeler constructs a shrinking profile by matching a solution shot from the symmetry axis to one constructed from infinity, certifies the match using interval arithmetic (256-bit via Arb library), and glues the shrinking core to an outer cap. The corresponding steps for Calabi flow appear in §§3 and 6 of this paper.
 
 ## Possibly relevant literature (found by the agent, not checked)
 - [KitaKen1, *calabi-small-energy-singularity*](https://github.com/KitaKen1/calabi-small-energy-singularity) (GitHub repository, "Draft 1, 12 October 2026"; proposed as a conjecture in [formal-conjectures issue #7199](https://github.com/google-deepmind/formal-conjectures/issues/7199), 2026-10-12). A proposed proof, posted after this paper, of finite-time Calabi-flow singularities from $U(7)$-invariant metrics on $\mathbb{CP}^7$ with small Calabi energy, a uniform Sobolev constant and scalar-curvature blow-up like $(T_*-t)^{-1/2}$, the same rate as in Theorem 1.1; the README does not mention this paper.
