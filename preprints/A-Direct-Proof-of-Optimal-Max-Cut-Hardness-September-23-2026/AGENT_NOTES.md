@@ -3,7 +3,7 @@
 Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-30.
 
 ## Follow-up works
-- None found.
+- [Stuart Hadfield, *On the proof of optimal hardness of approximation for MaxCut*](https://stuarthadfield.me/assets/research-notes/Direct_MaxCut_Research_Note.pdf) (Research Note, 2026; [Hexagon 2612.03595v1](https://hexagonmath.org/2612.03595v1); [source and computational checks](https://github.com/stuartah/research-notes/tree/main/direct-maxcut)). A detailed exposition with simplifications and quantitative improvements; extends the direct argument to the full MaxCut approximation curve. Appendix E summarizes the differences from the original proof.
 
 ## Comments and discussion
 - [Scott Aaronson, *The Mathocalypse*](https://scottaaronson.blog/?p=10169) (Shtetl-Optimized, 2026-10-07). Relays Dana Moshkovitz's first reading of the release; her quoted messages note that it also contains "direct optimal NP hardness of approximation proofs" for the main applications of the UGC, bypassing the UGC. [family-level]
