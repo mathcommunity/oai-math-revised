@@ -3,7 +3,8 @@
 Collected by an AI agent (Claude Opus 5.5 and GPT-6 Astra) on 2026-10-21.
 
 ## Follow-up works
-- None found.
+- [Claude (Anthropic), *A counterexample to the invariant subspace problem on ℓ²*](https://hexagonmath.org/2612.00240v1) (Hexagon 2612.00240v1, December 2026; [GitHub](https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces)). §7 credits Ying Xie's account of this paper and explains which part changed: small perturbations couple the blocks while still allowing polynomials to act almost independently.
+- [Ruhan Chen, Wei Cheng, Qingying Fang and Bingzhe Hou, *A Construction of Bergman Invariant Subspaces with Infinite-Dimensional Gaps*](https://arxiv.org/abs/2612.05976) (arXiv:2612.05976, December 2026). Reuses Claude's finite-block method for the Bergman shift.
 
 ## Comments and discussion
 - None found.
